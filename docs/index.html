@@ -17,6 +17,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <link href="assets/css/styles.css?v=32" rel="stylesheet"/>
+<style>
+.banners-cmf{background:var(--navy)}
+.banner-cmf{display:block}
+.banner-cmf img{width:100%;height:auto;display:block}
+.banner-sep{height:6px;background:var(--lima)}   /* línea verde entre los 2 banners */
+</style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -396,6 +402,33 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 <!-- BRANDS -->
 <!-- APP SECTION — FEATURE BENTO -->
+
+<!-- ============================================================
+     BANNERS (entre "Elige tu tarjeta" y la sección App)
+     - Cada banner usa imagen LARGA (escritorio) y CUADRADA (móvil).
+     - Reemplaza las URLs de imágenes y de enlaces (marcadas abajo).
+     ============================================================ -->
+<section class="banners-cmf">
+  <!-- BANNER 1 -> lleva a un URL externo -->
+  <a href="PON_AQUI_EL_URL_DEL_BANNER_1" target="_blank" rel="noopener noreferrer" class="banner-cmf">
+    <picture>
+      <source media="(max-width:699px)" srcset="https://storage.googleapis.com/web-cmf/images/INDEX/BANNER_1_CUADRADO.png">
+      <img src="https://storage.googleapis.com/web-cmf/images/INDEX/BANNER_1_LARGO.png" alt="Banner 1" loading="lazy">
+    </picture>
+  </a>
+
+  <!-- Línea separadora (cámbiala a azul con: background:var(--navy3)) -->
+  <div class="banner-sep"></div>
+
+  <!-- BANNER 2 -> lleva a otra página HTML -->
+  <a href="PON_AQUI_LA_PAGINA.html" class="banner-cmf">
+    <picture>
+      <source media="(max-width:699px)" srcset="https://storage.googleapis.com/web-cmf/images/INDEX/BANNER_2_CUADRADO.png">
+      <img src="https://storage.googleapis.com/web-cmf/images/INDEX/BANNER_2_LARGO.png" alt="Banner 2" loading="lazy">
+    </picture>
+  </a>
+</section>
+
 <section class="app-section">
 <div class="app-head reveal">
 <div class="section-label"></div>
